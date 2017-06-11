@@ -1,7 +1,7 @@
-So if post = Post.first
-And user = User.first
-
-issue.like(user)
-issue.likes.count #=> 1
-issue.unlike(user)
-issue.likes.count #=> 0
+So if post = Post.first <br>
+And user = User.first <br>
+<br>
+issue.like(user)<br>
+issue.likes.count #=> 1<br>
+issue.unlike(user)<br>
+issue.likes.count #=> 0<br>
